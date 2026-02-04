@@ -1,0 +1,248 @@
+{
+  "annotations": [
+    {
+      "annotation_metadata": {
+        "curator": {
+          "name": "",
+          "email": ""
+        },
+        "annotator": {},
+        "version": "0.1.80",
+        "corpus": "",
+        "annotation_tools": "",
+        "annotation_rules": "",
+        "validation": "",
+        "data_source": "MSAF"
+      },
+      "namespace": "segment_open",
+      "data": [
+        {
+          "time": 0.0,
+          "duration": 0.8359183673469388,
+          "value": "A",
+          "confidence": null
+        },
+        {
+          "time": 0.8359183673469388,
+          "duration": 7.848344671201814,
+          "value": "@",
+          "confidence": null
+        },
+        {
+          "time": 8.684263038548753,
+          "duration": 23.219954648526077,
+          "value": "@",
+          "confidence": null
+        },
+        {
+          "time": 31.90421768707483,
+          "duration": 10.170340136054424,
+          "value": "@",
+          "confidence": null
+        },
+        {
+          "time": 42.074557823129254,
+          "duration": 10.8669387755102,
+          "value": "@",
+          "confidence": null
+        },
+        {
+          "time": 52.94149659863945,
+          "duration": 14.257052154195016,
+          "value": "@",
+          "confidence": null
+        },
+        {
+          "time": 67.19854875283447,
+          "duration": 11.238458049886617,
+          "value": "@",
+          "confidence": null
+        },
+        {
+          "time": 78.43700680272109,
+          "duration": 12.353015873015877,
+          "value": "@",
+          "confidence": null
+        },
+        {
+          "time": 90.79002267573696,
+          "duration": 12.770975056689338,
+          "value": "@",
+          "confidence": null
+        },
+        {
+          "time": 103.5609977324263,
+          "duration": 11.609977324263042,
+          "value": "@",
+          "confidence": null
+        },
+        {
+          "time": 115.17097505668934,
+          "duration": 13.514013605442187,
+          "value": "@",
+          "confidence": null
+        },
+        {
+          "time": 128.68498866213153,
+          "duration": 20.247800453514742,
+          "value": "@",
+          "confidence": null
+        },
+        {
+          "time": 148.93278911564627,
+          "duration": 10.495419501133767,
+          "value": "@",
+          "confidence": null
+        },
+        {
+          "time": 159.42820861678004,
+          "duration": 17.600725623582775,
+          "value": "@",
+          "confidence": null
+        },
+        {
+          "time": 177.02893424036282,
+          "duration": 0.01909297052154102,
+          "value": "A",
+          "confidence": null
+        }
+      ],
+      "sandbox": {
+        "boundaries_id": "sf",
+        "labels_id": null,
+        "timestamp": "2026/02/03 13:23:23",
+        "annot_beats": false,
+        "feature": "pcp",
+        "framesync": false,
+        "M_gaussian": 27,
+        "m_embedded": 3,
+        "k_nearest": 0.04,
+        "Mp_adaptive": 28,
+        "offset_thres": 0.05,
+        "bound_norm_feats": Infinity,
+        "hier": false
+      },
+      "time": 0,
+      "duration": null
+    },
+    {
+      "annotation_metadata": {
+        "curator": {
+          "name": "",
+          "email": ""
+        },
+        "annotator": {},
+        "version": "0.1.80",
+        "corpus": "",
+        "annotation_tools": "",
+        "annotation_rules": "",
+        "validation": "",
+        "data_source": "MSAF"
+      },
+      "namespace": "segment_open",
+      "data": [
+        {
+          "time": 0.0,
+          "duration": 0.8359183673469388,
+          "value": "E",
+          "confidence": null
+        },
+        {
+          "time": 0.8359183673469388,
+          "duration": 14.210612244897959,
+          "value": "B",
+          "confidence": null
+        },
+        {
+          "time": 15.046530612244897,
+          "duration": 6.408707482993197,
+          "value": "C",
+          "confidence": null
+        },
+        {
+          "time": 21.455238095238094,
+          "duration": 16.486167800453515,
+          "value": "B",
+          "confidence": null
+        },
+        {
+          "time": 37.94140589569161,
+          "duration": 16.486167800453515,
+          "value": "C",
+          "confidence": null
+        },
+        {
+          "time": 54.427573696145124,
+          "duration": 25.123990929705222,
+          "value": "D",
+          "confidence": null
+        },
+        {
+          "time": 79.55156462585035,
+          "duration": 22.89487528344671,
+          "value": "D",
+          "confidence": null
+        },
+        {
+          "time": 102.44643990929706,
+          "duration": 5.619229024943309,
+          "value": "D",
+          "confidence": null
+        },
+        {
+          "time": 108.06566893424036,
+          "duration": 21.733877551020413,
+          "value": "B",
+          "confidence": null
+        },
+        {
+          "time": 129.79954648526078,
+          "duration": 21.362358276643988,
+          "value": "A",
+          "confidence": null
+        },
+        {
+          "time": 151.16190476190476,
+          "duration": 25.86702947845805,
+          "value": "A",
+          "confidence": null
+        },
+        {
+          "time": 177.02893424036282,
+          "duration": 0.01909297052154102,
+          "value": "E",
+          "confidence": null
+        }
+      ],
+      "sandbox": {
+        "boundaries_id": "foote",
+        "labels_id": "scluster",
+        "timestamp": "2026/02/03 13:28:04",
+        "annot_beats": false,
+        "feature": "pcp",
+        "framesync": false,
+        "M_gaussian": 66,
+        "m_median": 12,
+        "L_peaks": 64,
+        "bound_norm_feats": "min_max",
+        "num_layers": 10,
+        "scluster_k": 4,
+        "evec_smooth": 9,
+        "rec_smooth": 9,
+        "rec_width": 9,
+        "hier": false
+      },
+      "time": 0,
+      "duration": null
+    }
+  ],
+  "file_metadata": {
+    "title": "",
+    "artist": "",
+    "release": "",
+    "duration": 177.04802721088436,
+    "identifiers": {},
+    "jams_version": "0.3.5"
+  },
+  "sandbox": {}
+}
